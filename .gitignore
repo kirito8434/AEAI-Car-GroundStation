@@ -1,0 +1,25 @@
+# Keil 编译产物与本地配置（不要提交）
+Firmware/Objects/
+Firmware/Listings/
+Firmware/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.axf
+*.hex
+*.bin
+*.o
+*.d
+*.crf
+*.lnp
+*.map
+*.htm
+*.dep
+*.bak
+*.log
+
+# 工程模板遗留的备份文件
+Firmware/User/main_*.txt
+
+# 系统临时文件
+Thumbs.db
+.DS_Store
